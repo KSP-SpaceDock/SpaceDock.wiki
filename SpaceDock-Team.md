@@ -27,6 +27,6 @@ Unknown601<br>
 sharksharkco<br><br>
 
 ### Notable Contributors
-[Coding Contributors](https://github.com/KSP-SpaceDock/SpaceDock/blob/master/THANKS)
-The [CKAN Team](https://github.com/orgs/KSP-CKAN/people)
+[Coding Contributors](https://github.com/KSP-SpaceDock/SpaceDock/blob/master/THANKS)<br>
+The [CKAN Team](https://github.com/orgs/KSP-CKAN/people)<br>
 Rune<br>
