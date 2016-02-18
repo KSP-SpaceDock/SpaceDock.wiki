@@ -1,0 +1,32 @@
+## SpaceDock is run by the following team members:
+
+
+### SpaceDock Admins
+VITAS<br>
+godarklight<br>
+Jattenalle<br>
+GenPage<br><br>
+
+### Development Team
+Thomas P.<br>
+FrikFry<br>
+GenPage<br>
+NecroBones<br>
+Olympic1<br>
+Sikian<br><br>
+
+### Support Team
+godarklight<br>
+inigma<br>
+ProjectThoth<br>
+Unknown601<br><br>
+
+### Graphics Team
+Unknown601<br>
+sharksharkco<br>
+Rune<br><br>
+
+### Notable Contributors
+[Coding Contributors](https://github.com/KSP-SpaceDock/SpaceDock/blob/master/THANKS)
+
+The [CKAN Team](https://github.com/orgs/KSP-CKAN/people): 
