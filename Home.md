@@ -1,1 +1,25 @@
-Welcome to the SpaceDock wiki!
+SpaceDock is Managed by the following amazing team members:
+
+SpaceDock Admins:
+@VITAS
+@godarklight
+@Jattenalle
+
+Development Team:
+@Thomas P.
+@FrikFry
+@GenPage
+@NecroBones
+Sikian
+
+Support Team: 
+support@spacedock.info
+@godarklight
+@inigma
+@ProjectThoth
+
+Notable Contributors:
+Coding Contributors https://github.com/KSP-SpaceDock/SpaceDock/blob/master/THANKS
+Graphics: sharksharkco, Rune
+
+The CKAN Team: 
