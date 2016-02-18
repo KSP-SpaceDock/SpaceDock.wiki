@@ -4,6 +4,7 @@ SpaceDock Admins:
 @VITAS
 @godarklight
 @Jattenalle
+@GenPage
 
 Development Team:
 @Thomas P.
