@@ -22,4 +22,4 @@ Notable Contributors:
 Coding Contributors https://github.com/KSP-SpaceDock/SpaceDock/blob/master/THANKS
 Graphics: sharksharkco, Rune
 
-The CKAN Team: 
+The CKAN Team: https://github.com/orgs/KSP-CKAN/people
