@@ -1,5 +1,6 @@
 ## SpaceDock is run by the following team members:
 
+![](https://i.gyazo.com/77eaa9e003e45e6a7a36eddf2c8dd034.png)
 
 ### SpaceDock Admins
 VITAS<br>
