@@ -1,26 +1,29 @@
 SpaceDock is Managed by the following amazing team members:
 
-SpaceDock Admins:
-@VITAS
-@godarklight
-@Jattenalle
-@GenPage
+**SpaceDock Admins:**
+* @VITAS
+* @godarklight
+* @Jattenalle
+* @GenPage
 
-Development Team:
-@Thomas P.
-@FrikFry
-@GenPage
-@NecroBones
-Sikian
+**Development Team:**
+* @Thomas P.
+* @FrikFry
+* @GenPage
+* @NecroBones
+* @Olympic1
+* Sikian
 
-Support Team: 
+**Support Team:**  
 support@spacedock.info
-@godarklight
-@inigma
-@ProjectThoth
+* @godarklight
+* @inigma
+* @ProjectThoth
 
-Notable Contributors:
-Coding Contributors https://github.com/KSP-SpaceDock/SpaceDock/blob/master/THANKS
-Graphics: sharksharkco, Rune
+**Notable Contributors:**
+* [Coding Contributors](https://github.com/KSP-SpaceDock/SpaceDock/blob/master/THANKS)
+* Graphics:
+    * sharksharkco
+    * Rune
 
-The CKAN Team: https://github.com/orgs/KSP-CKAN/people
+The [CKAN Team](https://github.com/orgs/KSP-CKAN/people): 
