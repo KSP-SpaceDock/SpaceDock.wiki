@@ -29,7 +29,7 @@ sharksharkco<br>
 [Rune](http://forum.kerbalspaceprogram.com/index.php?/profile/52690-rune/)<br><br>
 
 ### Bots
-[Space-Duck]
+Space Duck (Space-Duck) <br><br>
 
 ### Notable Contributors
 [Coding Contributors](https://github.com/KSP-SpaceDock/SpaceDock/blob/master/THANKS)<br>
