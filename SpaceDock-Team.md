@@ -3,30 +3,30 @@
 ![](https://i.gyazo.com/77eaa9e003e45e6a7a36eddf2c8dd034.png)
 
 ### SpaceDock Admins
-VITAS<br>
-godarklight<br>
-Jattenalle<br>
-GenPage<br><br>
+[VITAS](http://forum.kerbalspaceprogram.com/index.php?/profile/124625-vitas/)<br>
+[godarklight](http://forum.kerbalspaceprogram.com/index.php?/profile/92588-godarklight/)<br>
+[Jattenalle](http://forum.kerbalspaceprogram.com/index.php?/profile/132104-jattenalle/)<br>
+[GenPage](http://forum.kerbalspaceprogram.com/index.php?/profile/158703-genpage/)<br><br>
 
 ### Development Team
-VITAS<br>
-Thomas P.<br>
-FrikFry<br>
-GenPage<br>
-NecroBones<br>
-Olympic1<br>
+[VITAS](http://forum.kerbalspaceprogram.com/index.php?/profile/124625-vitas/)<br>
+[Thomas P.](http://forum.kerbalspaceprogram.com/index.php?/profile/113164-thomas-p/)<br>
+[FrikFry](http://forum.kerbalspaceprogram.com/index.php?/profile/141542-frikfry/)<br>
+[GenPage](http://forum.kerbalspaceprogram.com/index.php?/profile/158703-genpage/)<br>
+[NecroBones](http://forum.kerbalspaceprogram.com/index.php?/profile/105424-necrobones/)<br>
+[Olympic1](http://forum.kerbalspaceprogram.com/index.php?/profile/79730-olympic1/)<br>
 Sikian<br><br>
 
 ### Support Team
-godarklight<br>
-inigma<br>
-ProjectThoth<br>
-Unknown601<br><br>
+[godarklight](http://forum.kerbalspaceprogram.com/index.php?/profile/92588-godarklight/)<br>
+[inigma](http://forum.kerbalspaceprogram.com/index.php?/profile/69310-inigma/)<br>
+[ProjectThoth](http://forum.kerbalspaceprogram.com/index.php?/profile/119189-projectthoth/)<br>
+[Unknown601](http://forum.kerbalspaceprogram.com/index.php?/profile/146355-unknown601/)<br><br>
 
 ### Graphics Team
-Unknown601<br>
+[Unknown601](http://forum.kerbalspaceprogram.com/index.php?/profile/146355-unknown601/)<br>
 sharksharkco<br>
-Rune<br><br>
+[Rune](http://forum.kerbalspaceprogram.com/index.php?/profile/52690-rune/)<br><br>
 
 ### Notable Contributors
 [Coding Contributors](https://github.com/KSP-SpaceDock/SpaceDock/blob/master/THANKS)<br>
