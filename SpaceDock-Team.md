@@ -15,6 +15,7 @@
 [GenPage](http://forum.kerbalspaceprogram.com/index.php?/profile/158703-genpage/)<br>
 [NecroBones](http://forum.kerbalspaceprogram.com/index.php?/profile/105424-necrobones/)<br>
 [Olympic1](http://forum.kerbalspaceprogram.com/index.php?/profile/79730-olympic1/)<br>
+[EIREXE](http://forum.kerbalspaceprogram.com/index.php?/profile/12714-eirexe/)<br>
 Sikian<br><br>
 
 ### Support Team
