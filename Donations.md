@@ -7,4 +7,6 @@ https://github.com/KSP-SpaceDock/SpaceDock/wiki/SpaceDock-Team
 
 [{DONATE HERE}](https://www.patreon.com/user?u=2903335&ty=p)
 
+[{HALL OF DONATION}](https://github.com/KSP-SpaceDock/SpaceDock/wiki/HALL-OF-DONATION)
+See People who are already supporting us
 
