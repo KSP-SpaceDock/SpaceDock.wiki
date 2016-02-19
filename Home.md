@@ -4,4 +4,4 @@
 
 ##[ Donations](https://github.com/KSP-SpaceDock/SpaceDock/wiki/Donations)
 
-##[About SpaceDock](https://github.com/KSP-SpaceDock/SpaceDock/wiki/SpaceDock)
+##[ About SpaceDock](https://github.com/KSP-SpaceDock/SpaceDock/wiki/SpaceDock)
