@@ -28,6 +28,9 @@ Sikian<br><br>
 sharksharkco<br>
 [Rune](http://forum.kerbalspaceprogram.com/index.php?/profile/52690-rune/)<br><br>
 
+### Bots
+[Space-Duck]
+
 ### Notable Contributors
 [Coding Contributors](https://github.com/KSP-SpaceDock/SpaceDock/blob/master/THANKS)<br>
 The [CKAN Team](https://github.com/orgs/KSP-CKAN/people)<br>
