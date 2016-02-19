@@ -1,5 +1,5 @@
 # Welcome to the SpaceDock wiki!
 
-[The Team ](https://github.com/KSP-SpaceDock/SpaceDock/wiki/SpaceDock-Team)
+##[ The Team ](https://github.com/KSP-SpaceDock/SpaceDock/wiki/SpaceDock-Team)
 
-[Donations](https://github.com/KSP-SpaceDock/SpaceDock/wiki/Donations)
+##[ Donations](https://github.com/KSP-SpaceDock/SpaceDock/wiki/Donations)
