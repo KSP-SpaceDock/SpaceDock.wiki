@@ -20,8 +20,8 @@ Sikian<br><br>
 ### Support Team
 godarklight<br>
 inigma<br>
-Unknown601<br>
-ProjectThoth<br><br>
+ProjectThoth<br>
+Unknown601<br><br>
 
 ### Graphics Team
 Unknown601<br>
