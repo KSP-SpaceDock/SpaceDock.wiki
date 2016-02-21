@@ -26,7 +26,7 @@
 
 ### Graphics Team
 [Unknown601](http://forum.kerbalspaceprogram.com/index.php?/profile/146355-unknown601/)<br>
-sharksharkco<br>
+[sharksharkco](http://forum.kerbalspaceprogram.com/index.php?/profile/159059-sharksharkco/)<br>
 
 ### Bots
 Space Duck (Space-Duck) <br><br>
