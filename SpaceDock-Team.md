@@ -4,7 +4,7 @@
 
 ### SpaceDock Admins
 [VITAS](http://forum.kerbalspaceprogram.com/index.php?/profile/124625-vitas/)<br>
-[godarklight](forum.kerbalspaceprogram.com/index.php?/profile/92588-godarklight/)<br>
+[godarklight](http://forum.kerbalspaceprogram.com/index.php?/profile/92588-godarklight/)<br>
 [Jattenalle](http://forum.kerbalspaceprogram.com/index.php?/profile/132104-jattenalle/)<br>
 [GenPage](http://forum.kerbalspaceprogram.com/index.php?/profile/158703-genpage/)<br><br>
 
@@ -19,7 +19,7 @@
 
 
 ### Support Team
-[godarklight](forum.kerbalspaceprogram.com/index.php?/profile/92588-godarklight)<br>
+[godarklight](http://forum.kerbalspaceprogram.com/index.php?/profile/92588-godarklight)<br>
 [inigma](http://forum.kerbalspaceprogram.com/index.php?/profile/69310-inigma/)<br>
 [ProjectThoth](http://forum.kerbalspaceprogram.com/index.php?/profile/119189-projectthoth/)<br>
 [Unknown601](http://forum.kerbalspaceprogram.com/index.php?/profile/146355-unknown601/)<br><br>
