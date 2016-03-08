@@ -4,7 +4,7 @@
 
 ### SpaceDock Admins
 [VITAS](http://forum.kerbalspaceprogram.com/index.php?/profile/124625-vitas/)<br>
-[godarklight](http://forum.kerbalspaceprogram.com/index.php?/profile/92588-godarklight/) [(H.o.m.o)](http://0.media.dorkly.cvcdn.com/38/93/cdd3231bc206689fae8a5381a9bba46f.gif)<br>
+[godarklight](http://forum.kerbalspaceprogram.com/index.php?/profile/92588-godarklight/)<br>
 [Jattenalle](http://forum.kerbalspaceprogram.com/index.php?/profile/132104-jattenalle/)<br>
 [GenPage](http://forum.kerbalspaceprogram.com/index.php?/profile/158703-genpage/)<br><br>
 
