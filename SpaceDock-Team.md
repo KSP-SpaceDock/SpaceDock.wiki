@@ -19,7 +19,7 @@
 
 
 ### Support Team
-[godarklight](http://forum.kerbalspaceprogram.com/index.php?/profile/92588-godarklight) [(H.o.m.o)](http://0.media.dorkly.cvcdn.com/38/93/cdd3231bc206689fae8a5381a9bba46f.gif)<br>
+[godarklight](http://forum.kerbalspaceprogram.com/index.php?/profile/92588-godarklight)<br>
 [inigma](http://forum.kerbalspaceprogram.com/index.php?/profile/69310-inigma/)<br>
 [ProjectThoth](http://forum.kerbalspaceprogram.com/index.php?/profile/119189-projectthoth/)<br>
 [Unknown601](http://forum.kerbalspaceprogram.com/index.php?/profile/146355-unknown601/)<br><br>
