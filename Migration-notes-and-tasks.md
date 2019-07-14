@@ -18,9 +18,11 @@
 
   ~~Learn about flask redirect~~
 
-  Reverse proxy config missing? https://httpd.apache.org/docs/2.4/mod/mod_proxy.html#proxypassreverse
+  ~~Reverse proxy config missing? https://httpd.apache.org/docs/2.4/mod/mod_proxy.html#proxypassreverse~~
 
-  How does it work in ATS? https://docs.trafficserver.apache.org/en/7.1.x/index.html
+  ~~How does it work in ATS? https://docs.trafficserver.apache.org/en/7.1.x/index.html~~
+
+  https://docs.trafficserver.apache.org/en/7.1.x/admin-guide/files/records.config.en.html#proxy-config-url-remap-pristine-host-hdr
 
   > btw reson i hard coded the domain in places is that the code insists on adding the local hostname (sd1.52k) in front and not the external domain (spacedock.info)
   > if you can find a solution to that i will be very happy :)
