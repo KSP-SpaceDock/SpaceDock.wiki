@@ -2,6 +2,16 @@
 
 - NetKAN is checked out for pull request generation and web hook identifier lookup
 
+Required Apache2 modules:
+
+- expires
+- rewrite
+- proxy
+- xsendfile
+- proxy_http
+- proxy_balancer
+- lbmethod_byrequests
+
 ## Naming
 
 | Server | External host | Branch | Description |
