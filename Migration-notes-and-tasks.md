@@ -12,6 +12,17 @@ Required Apache2 modules:
 - proxy_balancer
 - lbmethod_byrequests
 
+```
+sudo apt-get install libapache2-mod-xsendfile
+sudo a2enmod expires
+sudo a2enmod rewrite
+sudo a2enmod proxy
+sudo a2enmod xsendfile 
+sudo a2enmod proxy_http
+sudo a2enmod proxy_balancer 
+sudo a2enmod lbmethod_byrequests
+```
+
 ## Naming
 
 | Server | External host | Branch | Description |
