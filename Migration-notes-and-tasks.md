@@ -28,7 +28,7 @@
 
 - [ ] Merge back prod changes to GitHub
 
-  What to do with dev branch? - Obsolete, deprecate
+  ~~What to do with dev branch? - Obsolete, deprecate~~
 
 - [ ] Set up hooks so code gets auto updated with commits/merges on GitHub
 
