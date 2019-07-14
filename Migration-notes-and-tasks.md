@@ -1,0 +1,64 @@
+## Notes
+
+- NetKAN is checked out for pull request generation and web hook identifier lookup
+
+## Naming
+
+| Server | External host | Branch |
+| --- | --- | --- |
+| sd1.52k | spacedock.info | master |
+| sd2.52k | alpha.spacedock.info | alpha |
+| sd6.52k | beta.spacedock.info | beta |
+
+## Server clean-up
+
+- [ ] Fix redirect() calls to not hard code spacedock.info
+
+  config.ini dev.domain property?
+
+  ~~Learn about flask redirect~~
+
+  Reverse proxy config missing? https://httpd.apache.org/docs/2.4/mod/mod_proxy.html#proxypassreverse
+
+  How does it work in ATS? https://docs.trafficserver.apache.org/en/7.1.x/index.html
+
+  > btw reson i hard coded the domain in places is that the code insists on adding the local hostname (sd1.52k) in front and not the external domain (spacedock.info)
+  > if you can find a solution to that i will be very happy :)
+  > It needs some cleaning before we can merge it (has hardcoded spacedock.info for redirects).
+
+- [ ] Merge back prod changes to GitHub
+
+  What to do with dev branch? - Obsolete, deprecate
+
+- [ ] Set up hooks so code gets auto updated with commits/merges on GitHub
+
+  The pull command uses the wrong branch
+
+  ~~Need to install git~~
+
+  config.ini properties:
+    - `dev.hook_ips`
+    - `dev.hook_repository`
+    - `dev.hook_branch` - change this to a dev branch?
+    - `dev.restart_command`
+
+- [ ] alpha and beta server go-lives
+
+  Make branches
+
+  > The goal is to create installations and ways for everyone willing help with development and for me to know when a codebase its stable enough to deploy.
+  > ﻿ the config.ini in that folder contains db credentials for testing and stageing but you need to create tables.
+
+- [ ] Fix config.ini dev.source-code property (still says KerbalStuff)
+
+## Future enhancements
+
+- [ ] `created` property for mod_version in API
+- [ ] Refactor CKAN notifications into game-neutral plugins
+- [ ] Allow changing name (LGG says you can't)
+- [ ] Allow request removal from CKAN
+
+### Web hooks
+
+- [ ] SpaceDock-Notify should be handled by CKAN
+- [ ] Pull request generation should be handled by CKAN
