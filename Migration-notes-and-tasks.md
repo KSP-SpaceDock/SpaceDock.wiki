@@ -7,8 +7,8 @@
 | Server | External host | Branch | Description |
 | --- | --- | --- | --- |
 | sd1.52k | [spacedock.info](https://spacedock.info) | master | Current production server |
-| sd2.52k | [alpha.spacedock.info](https://alpha.spacedock.info) | alpha | Stable-ish changes to be merged into production |
-| sd6.52k | [beta.spacedock.info](https://beta.spacedock.info) | beta | Latest raw changes merged from fix/feature branches |
+| sd2.52k | [beta.spacedock.info](https://beta.spacedock.info) | beta | Stable-ish changes to be merged into production |
+| sd6.52k | [alpha.spacedock.info](https://alpha.spacedock.info) | alpha | Latest raw changes merged from fix/feature branches |
 
 ## Server clean-up
 
