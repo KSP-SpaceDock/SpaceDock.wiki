@@ -43,7 +43,7 @@ sudo apt-get install python3-distutils postgresql nodejs python-pip virtualenv r
 
 - [ ] Fix redirect() calls to not hard code spacedock.info
 
-  config.ini dev.domain property?
+  ~~config.ini dev.domain property?~~
 
   ~~Learn about flask redirect~~
 
@@ -73,7 +73,7 @@ sudo apt-get install python3-distutils postgresql nodejs python-pip virtualenv r
     - `dev.hook_branch` - change this to a dev branch?
     - `dev.restart_command`
 
-- [ ] alpha and beta server go-lives
+- [x] alpha and beta server go-lives
 
   ~~Make branches~~
 
