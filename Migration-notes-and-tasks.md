@@ -39,6 +39,8 @@ sudo apt-get install python3-distutils postgresql nodejs python-pip virtualenv r
 
 ## Server clean-up
 
+- [ ] Get systemd working (`start.sh` works, `systemctl start spacedock.target` maxes out CPU and RAM)
+
 - [ ] Fix redirect() calls to not hard code spacedock.info
 
   config.ini dev.domain property?
