@@ -41,7 +41,7 @@ sudo apt-get install python3-distutils postgresql nodejs python-pip virtualenv r
 
 - [x] Get systemd working (`start.sh` works, `systemctl start spacedock.target` maxes out CPU and RAM)
 
-- [ ] Fix redirect() calls to not hard code spacedock.info
+- [x] Fix redirect() calls to not hard code spacedock.info
 
   ~~config.ini dev.domain property?~~
 
@@ -63,9 +63,9 @@ sudo apt-get install python3-distutils postgresql nodejs python-pip virtualenv r
 
 - [ ] Set up hooks so code gets auto updated with commits/merges on GitHub
 
-  The pull command uses the wrong branch
+  ~~The pull command uses the wrong branch~~
 
-  Need to get systemd working first because that's how it restarts
+  ~~Need to get systemd working first because that's how it restarts~~
 
   ~~Need to install git~~
 
