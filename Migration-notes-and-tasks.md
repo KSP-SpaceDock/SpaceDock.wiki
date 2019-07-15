@@ -65,6 +65,8 @@ sudo apt-get install python3-distutils postgresql nodejs python-pip virtualenv r
 
   The pull command uses the wrong branch
 
+  Need to get systemd working first because that's how it restarts
+
   ~~Need to install git~~
 
   config.ini properties:
