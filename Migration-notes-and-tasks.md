@@ -73,14 +73,14 @@ sudo apt-get install python3-distutils postgresql nodejs python-pip virtualenv r
 
 - [ ] alpha and beta server go-lives
 
-  Make branches
+  ~~Make branches~~
 
   > only run one iunstance of gunicorn because its only for testing not for many people hammering it
 
   > The goal is to create installations and ways for everyone willing help with development and for me to know when a codebase its stable enough to deploy.
   > ﻿ the config.ini in that folder contains db credentials for testing and stageing but you need to create tables.
 
-- [ ] Fix config.ini dev.source-code property (still says KerbalStuff)
+- [x] Fix config.ini dev.source-code property (still says KerbalStuff)
 
 ## Future enhancements
 
