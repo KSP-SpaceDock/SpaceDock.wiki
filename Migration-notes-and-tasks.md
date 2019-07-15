@@ -55,7 +55,7 @@ sudo apt-get install python3-distutils postgresql nodejs python-pip virtualenv r
   > if you can find a solution to that i will be very happy :)
   > It needs some cleaning before we can merge it (has hardcoded spacedock.info for redirects).
 
-- [ ] Merge back prod changes to GitHub
+- [x] Merge back prod changes to GitHub
 
   ~~What to do with dev branch? - Obsolete, deprecate~~
 
@@ -74,6 +74,8 @@ sudo apt-get install python3-distutils postgresql nodejs python-pip virtualenv r
 - [ ] alpha and beta server go-lives
 
   Make branches
+
+  > only run one iunstance of gunicorn because its only for testing not for many people hammering it
 
   > The goal is to create installations and ways for everyone willing help with development and for me to know when a codebase its stable enough to deploy.
   > ﻿ the config.ini in that folder contains db credentials for testing and stageing but you need to create tables.
