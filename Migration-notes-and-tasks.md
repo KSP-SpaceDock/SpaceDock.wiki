@@ -23,6 +23,12 @@ sudo a2enmod proxy_balancer
 sudo a2enmod lbmethod_byrequests
 ```
 
+Other dependencies:
+
+```
+sudo apt-get install python3-distutils
+```
+
 ## Naming
 
 | Server | External host | Branch | Description |
