@@ -26,7 +26,7 @@ sudo a2enmod lbmethod_byrequests
 Other dependencies:
 
 ```
-sudo apt-get install python3-distutils postgresql nodejs
+sudo apt-get install python3-distutils postgresql nodejs python-pip
 ```
 
 ## Naming
