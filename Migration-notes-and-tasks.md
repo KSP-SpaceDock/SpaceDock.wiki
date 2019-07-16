@@ -63,6 +63,12 @@ sudo apt-get install python3-distutils postgresql nodejs python-pip virtualenv r
 
 - [ ] Set up hooks so code gets auto updated with commits/merges on GitHub
 
+  <details><summary>Details...</summary>
+
+  ![hook screenshot](https://i.imgur.com/JWCtCmP.png)
+
+  </details>
+
   ~~The pull command uses the wrong branch~~
 
   ~~Need to get systemd working first because that's how it restarts~~
