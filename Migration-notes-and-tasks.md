@@ -94,7 +94,7 @@ sudo apt-get install python3-distutils postgresql nodejs python-pip virtualenv r
 
 ## Future enhancements
 
-- [ ] `created` property for mod_version in API
+- [x] `created` property for mod_version in API
 - [ ] Refactor CKAN notifications into game-neutral plugins
 - [ ] Allow changing name (LGG says you can't)
 - [ ] Allow request removal from CKAN
