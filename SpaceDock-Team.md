@@ -1,7 +1,5 @@
 ## SpaceDock is run by the following team members:
 
-![](http://sktk.us/db/SpaceDock-Assets/Web/SpaceDock-Icon-Text-Transparent-Blue.png)
-
 ### SpaceDock Admins
 [VITAS](http://forum.kerbalspaceprogram.com/index.php?/profile/124625-vitas/)<br>
 [godarklight](http://forum.kerbalspaceprogram.com/index.php?/profile/92588-godarklight/)<br>
