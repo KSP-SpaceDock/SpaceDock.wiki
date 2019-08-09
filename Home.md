@@ -1,9 +1,8 @@
 # Welcome to the SpaceDock wiki!
-![](http://sktk.us/db/SpaceDock-Assets/Web/SpaceDock-Icon-Text-Transparent-Blue.png)
-## [The Team ](https://github.com/KSP-SpaceDock/SpaceDock/wiki/SpaceDock-Team)
 
-## [Donations](https://github.com/KSP-SpaceDock/SpaceDock/wiki/Donations)
+**SpaceDock is a mod hosting website**, widely used especially in the [Kerbal Space Program](https://www.kerbalspaceprogram.com/) community.
+It is the successor of KerbalStuff, after it unexpectedly shut down over night.
 
-## [Support](https://github.com/KSP-SpaceDock/SpaceDock/wiki/Support)
+[The Team](https://github.com/KSP-SpaceDock/SpaceDock/wiki/SpaceDock-Team)
 
-## [About SpaceDock](https://github.com/KSP-SpaceDock/SpaceDock/wiki/SpaceDock)
+[Donations](https://github.com/KSP-SpaceDock/SpaceDock/wiki/Donations)
