@@ -1,9 +1,12 @@
-### If you would like to help keep **SpaceDock** up and running for a long time to come, here are the links :)
+## Donate to the SpaceDock Team
 
 The Team you are supporting
 https://github.com/KSP-SpaceDock/SpaceDock/wiki/SpaceDock-Team
 
-[DONATE HERE](https://www.patreon.com/spacedock)
+[Donate via Patreon](https://www.patreon.com/spacedock) to VITAS, who runs all the servers out of his own pocket.
 
-[HALL OF DONATION](https://github.com/KSP-SpaceDock/SpaceDock/wiki/HALL-OF-DONATION)
+## Current Donators
+A big thank you to all of you!
 
+* [Redneck](http://forum.kerbalspaceprogram.com/index.php?/profile/2030-redneck/&do=content&page=1)
+* and all 57 other unknown patrons!
