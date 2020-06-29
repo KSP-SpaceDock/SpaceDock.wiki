@@ -42,11 +42,11 @@ However, you might want to [fork it](https://help.github.com/en/articles/fork-a-
 
 ### Python
 
-We use python-3.6, so you need this interpreter version installed. If your distribution doesn't have it, on linux you can use [pyenv](https://github.com/pyenv/pyenv) to install one locally.
+We use python-3.8, so you need this interpreter version installed. If your distribution doesn't have it, on linux you can use [pyenv](https://github.com/pyenv/pyenv) to install one locally.
 
 It is strongly recommended to use virtual environment for development to isolate your system from all the requirements:
 
-`python3.6 -m venv venv`
+`python3.8 -m venv venv`
 
 Then enter the venv:
 
