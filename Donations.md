@@ -1,7 +1,6 @@
 ## Donate to the SpaceDock Team
 
-The Team you are supporting
-https://github.com/KSP-SpaceDock/SpaceDock/wiki/SpaceDock-Team
+The Team you are supporting: [SpaceDock Team and Contributors](https://github.com/KSP-SpaceDock/SpaceDock/wiki/SpaceDock-Team-and-Contributors)
 
 [Donate via Patreon](https://www.patreon.com/spacedock) to VITAS, who runs all the servers out of his own pocket.
 
