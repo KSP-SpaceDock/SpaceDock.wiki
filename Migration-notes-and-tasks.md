@@ -11,7 +11,7 @@ Required Apache2 modules:
 - lbmethod_byrequests
 
 ```
-sudo apt-get install libapache2-mod-xsendfile
+sudo apt install libapache2-mod-xsendfile
 sudo a2enmod expires
 sudo a2enmod rewrite
 sudo a2enmod proxy
@@ -24,7 +24,7 @@ sudo a2enmod lbmethod_byrequests
 Other dependencies:
 
 ```
-sudo apt-get install python3-distutils python3-dev postgresql nodejs python-pip virtualenv redis-tools npm
+sudo apt install python3 python3-dev python3-pip python3-virtualenv postgresql redis-tools nodejs npm
 ```
 
 ## Naming
