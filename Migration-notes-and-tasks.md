@@ -1,30 +1,12 @@
-## Notes
-
-Required Apache2 modules:
-
-- expires
-- rewrite
-- proxy
-- xsendfile
-- proxy_http
-- proxy_balancer
-- lbmethod_byrequests
+## Dependencies
 
 ```
-sudo apt install libapache2-mod-xsendfile
-sudo a2enmod expires
-sudo a2enmod rewrite
-sudo a2enmod proxy
-sudo a2enmod xsendfile 
-sudo a2enmod proxy_http
-sudo a2enmod proxy_balancer 
-sudo a2enmod lbmethod_byrequests
+sudo apt install python3 python3-dev python3-pip python3-virtualenv nodejs npm
+sudo apt install postgresql-client redis apache2 libapache2-mod-xsendfile git
 ```
-
-Other dependencies:
-
+To enable the required Apache2 modules:
 ```
-sudo apt install python3 python3-dev python3-pip python3-virtualenv postgresql redis-tools nodejs npm
+sudo a2enmod expires rewrite proxy xsendfileproxy_http proxy_balancer lbmethod_byrequests
 ```
 
 ## Naming
