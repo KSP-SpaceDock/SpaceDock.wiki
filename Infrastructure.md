@@ -1,14 +1,3 @@
-## Dependencies
-
-```
-sudo apt install python3 python3-dev python3-pip python3-virtualenv nodejs npm
-sudo apt install postgresql-client redis apache2 libapache2-mod-xsendfile git
-```
-To enable the required Apache2 modules:
-```
-sudo a2enmod expires rewrite proxy xsendfileproxy_http proxy_balancer lbmethod_byrequests
-```
-
 ## Naming
 
 | Server | External host | Branch | Description |
@@ -17,9 +6,14 @@ sudo a2enmod expires rewrite proxy xsendfileproxy_http proxy_balancer lbmethod_b
 | sd2.52k | [beta.spacedock.info](https://beta.spacedock.info) | beta | Stable-ish changes to be merged into production |
 | sd6.52k | [alpha.spacedock.info](https://alpha.spacedock.info) | alpha | Latest raw changes merged from fix/feature branches |
 
+## web server setup
+
+The backend is a Flask application run with gunicorn.
+An Apache Web Server in the same container handles requests to static files (mod zips, background images, JS/CSS/fonts), and proxies dynamic requests to gunicorn.
+In front of all web servers of all containers is an Apache Traffic Server, which handles all the caching.
 
 ## Future enhancements
 
 - [ ] Refactor CKAN notifications into game-neutral plugins
 - [ ] Allow changing name (LGG says you can't)
-- [ ] Allow request removal from CKAN
+- [ ] Allow to request removal from CKAN
