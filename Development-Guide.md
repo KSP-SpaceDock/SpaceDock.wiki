@@ -162,4 +162,15 @@ This will gracefully shut down all the containers.
 
 ## Non-docker Setup
 
+### Dependencies
+
+```
+sudo apt install python3 python3-dev python3-pip python3-virtualenv nodejs npm
+sudo apt install postgresql-client redis apache2 libapache2-mod-xsendfile git
+```
+To enable the required Apache2 modules:
+```
+sudo a2enmod expires rewrite proxy xsendfileproxy_http proxy_balancer lbmethod_byrequests
+```
+
 [TODO] By someone who knows how to do that and what to be aware of.
