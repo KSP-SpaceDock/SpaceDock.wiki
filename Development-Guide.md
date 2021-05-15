@@ -174,3 +174,26 @@ sudo a2enmod expires rewrite proxy xsendfileproxy_http proxy_balancer lbmethod_b
 ```
 
 [TODO] By someone who knows how to do that and what to be aware of.
+
+## Database migrations
+
+Whenever we need to change the table layout (called schema) of one of the database tables, we need to write a migration to tell Postgres what to do. We use the [alembic](https://alembic.sqlalchemy.org/en/latest/) tool to help with the heavy lifting.
+
+### Generating new revisions
+
+Alembic can automatically write migration scripts for us by analyzing the currently active schema of the database and comparing it with what the ORM code in [objects.py](https://github.com/KSP-SpaceDock/SpaceDock/blob/master/KerbalStuff/objects.py) describes.
+If you've the Docker environment set up, you can use the `./generate_revision.sh` script in the repository. It outputs an auto-generated revision to the `alembic/versions/` directory.
+Please check this script carefully (both `upgrade()` and `downgrade()`, to make sure it does what you want it to do. Also give any new indices or constraints names, so they can be deleted in the `downgrade()` function.
+We never know whether a deployment may fail or not, so always make sure the downgrade script works 100%, so we have a way out in emergencies!
+
+The backend container automatically migrates the db to the latest revision on startup.
+
+### Downgrading revisions
+
+If you want to checkout a different branch that doesn't have all the migrations of the current branch, you need to downgrade the revision _before_ changing branches.
+0) Make sure you are on the branch that has the revisions you want to get rid of in the alembic directory, and start the server: `./start-setver.sh`
+1) Start a shell in the backend container: `docker-compose exec backend /bin/bash`
+2) Find the identifier of the revision you want to downgrade to (the last common revision across the two branches): ` alembic history`
+3) Downgrade the revision: `alembic downgrade <revision_id>`
+4) Exit the shell, checkout the new branch, restart the server: `./start-server.sh`
+5) Done!
