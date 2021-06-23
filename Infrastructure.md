@@ -34,7 +34,7 @@ In front of all web servers of all containers is an Apache Traffic Server, which
                       │    │ │                                     │  │
    ────────►┌───────┬─┘    │ │ ┌───────┐                ┌────────┐ │  │
             │       │      │ │ │       ├───────┬───────►│        │ │  │
-   ────────►│  ATS  ├──────┼─┤►│  AT   │       │        │gunicorn│ │  │
+   ────────►│  ATS  ├──────┼─┤►│  AW   │       │        │gunicorn│ │  │
             │       │      │ │ │       │       ▼        │        │ │  │
    ────────►└───────┴─┐    │ │ └───────┘ ┌────────────┐ └────────┘ │  │
                       │    │ │           │   storage  │            │  │
