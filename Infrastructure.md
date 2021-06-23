@@ -14,5 +14,39 @@ The two production containers (sd1a & sd1b) get swapped during upgrades, in a bl
 ## Web server setup
 
 The backend is a Flask application run with gunicorn.
-An Apache Web Server in the same container handles requests to static files (mod zips, background images, JS/CSS/fonts), and proxies dynamic requests to gunicorn.
+An Apache Web Server in the same container handles requests to static files (mod zips, background images, JS/CSS/fonts), serving them directly from disk, and proxies dynamic requests to gunicorn.
+
 In front of all web servers of all containers is an Apache Traffic Server, which handles all the caching.
+
+
+```
+                           ┌────────────────┐
+                           │  Alpha / Beta  │
+                           │                │
+                           │ analogous to   │
+                      ┌───►│                │
+                      │    │ production     │
+                      │    └────────────────┘
+                      │
+                      │    ┌──────────────────────────────────────────┐
+                      │    │     Production container                 │
+                      │    │ ┌─────────────────────────────────────┐  │
+                      │    │ │                                     │  │
+   ────────►┌───────┬─┘    │ │ ┌───────┐                ┌────────┐ │  │
+            │       │      │ │ │       ├───────┬───────►│        │ │  │
+   ────────►│  ATS  ├──────┼─┤►│  AT   │       │        │gunicorn│ │  │
+            │       │      │ │ │       │       ▼        │        │ │  │
+   ────────►└───────┴─┐    │ │ └───────┘ ┌────────────┐ └────────┘ │  │
+                      │    │ │           │   storage  │            │  │
+                      │    │ │           └────────────┘            │  │
+                      │    │ │                                     │  │
+                      │    │ └─────────────────────────────────────┘  │
+                      │    │                                          │
+                      │    └──────────────────────────────────────────┘
+                      │
+                      │    ┌─────────────────────────┐
+                      │    │                         │
+                      └───►│ Other stuff VITAS hosts │
+                           │                         │
+                           └─────────────────────────┘
+```
