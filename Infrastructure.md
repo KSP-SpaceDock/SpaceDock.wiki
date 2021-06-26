@@ -58,3 +58,11 @@ In front of all web servers of all containers is an Apache Traffic Server, which
                                  │                            │
                                  └────────────────────────────┘
 ```
+
+### Analyzing request path
+One can figure out through which servers a request went by looking at the `via:` header. Whenever one of the web servers passes it along to the next layer, it adds an entry for itself.
+E.g.
+* `via: http/1.1 localhost (52K)` means ATS (identifying itself as `localhost (52k)`) got the request and passed it to AW, which then served it from the disk without contacting gunicorn.
+* `via: 1.1 spacedock.info, http/1.1 localhost (52K)` means ATS received the request and passed it to AW (identifying as `spacedock.info`), which received it and passed it to gunicorn.
+
+Note that this header is "cached" alongside the actual content, i.e. if ATS serves the file from  memory cache, it still attaches the `via` part as if it forwarded it to AW.
