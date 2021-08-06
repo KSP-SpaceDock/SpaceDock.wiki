@@ -66,3 +66,19 @@ E.g.
 * `via: 1.1 spacedock.info, http/1.1 localhost (52K)` means ATS received the request and passed it to AW (identifying as `spacedock.info`), which received it and passed it to gunicorn.
 
 Note that this header is "cached" alongside the actual content, i.e. if ATS serves the file from  memory cache, it still attaches the `via` part as if it forwarded it to AW.
+
+## Storage
+The storage for the mods is a CIFS/SMB share mounted from a Hetzner storage box.
+The concrete mount situation is unclear, whether it's mounted on the host and bind-mounted into the container, or directly mounted in the container using Proxmox' UI, or mounted via a custom script.
+
+The mount options:
+```
+//xxxx.your-storagebox.de/backup on /storage/sdmods type cifs (rw,relatime,vers=3.0,sec=ntlmssp,cache=strict,username=xxxxx,uid=33,forceuid,gid=33,forcegid,addr=XXX.XXX.XXX.XXX,file_mode=0777,dir_mode=0777,seal,soft,nounix,serverino,mapposix,rsize=4194304,wsize=4194304,bsize=1048576,echo_interval=60,actimeo=1)
+```
+Some unknown output:
+```
+mp0: /mnt/storage3/storage/sdmods,mp=/storage/sdmods
+```
+- mounted twice?
+- try out `cache=loose` and compare performance
+- try out `fsc` and compare performance
