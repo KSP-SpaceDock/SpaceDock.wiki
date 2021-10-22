@@ -71,6 +71,7 @@ When you first clone the repository both `config.ini` and `alembic.ini` come wit
 ```sh
 cp config.ini.example config.ini
 cp alembic.ini.example alembic.ini
+cp logging.ini.example logging.ini
 ```
 
 Or wait until the `./start-server.sh` script (see below) will do this for you.
