@@ -131,7 +131,7 @@ Likewise, if you change anything in the site configuration in `config.ini`, you 
 
 **Important note:**
 
-Postgres, SpaceDocks DBMS, wants to `chown` and `chmod` the `./spacedock-db/pgdata` folder. It must be able to do that, else the startup will fail. So make sure your local git clone is not on a mounted NTFS drive or whatsoever.
+Postgres, SpaceDock's DBMS, wants to `chown` and `chmod` the `./spacedock-db/pgdata` folder. It must be able to do that, else the startup will fail. So make sure your local git clone is not on a mounted NTFS drive or whatsoever.
 
 If you don't want postgres to do that, change the `docker-compose.yml` to not mount a folder from your host system, but instead use a named docker volume for persistence, like this:
 
