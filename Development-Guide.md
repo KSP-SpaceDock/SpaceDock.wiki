@@ -103,6 +103,8 @@ Once there's a lot of green text saying `done`, go ahead and check out
 
 `localhost:5080`
 
+(http://192.168.99.100:5080/ on Windows)
+
 You should see a familiar looking website.
 
 To see the logs from the running server it is recommended to start:
