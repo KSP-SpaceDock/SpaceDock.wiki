@@ -119,7 +119,7 @@ _Credentials for DB access, including database name, are in the `.env` file._
 
 To open a shell in a running container, run
 
-`docker -it <container_name> bash`.
+`docker exec -it <container_name> bash`.
 
 Uploaded mods will be saved under `./storage` in your SpaceDock directory, and the database data can be found under `./spacedock-db/pgdata`. Both folders are mounted to the respective containers, so the data is persisted between container builds and runs.
 
