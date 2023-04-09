@@ -196,7 +196,7 @@ The backend container automatically migrates the db to the latest revision on st
 If you want to checkout a different branch that doesn't have all the migrations of the current branch, you need to downgrade the revision _before_ changing branches.
 
 0) Make sure you are on the branch that has the revisions you want to get rid of in the alembic directory, and start the server: `./start-server.sh`
-1) Start a shell in the backend container: `docker-compose exec backend /bin/bash`
+1) Start a shell in the backend container: `docker-compose exec backend bash`
 2) Find the identifier of the revision you want to downgrade to (the last common revision across the two branches): ` alembic history`
 3) Downgrade the revision: `alembic downgrade <revision_id>`
 4) Exit the shell, checkout the new branch, restart the server: `./start-server.sh`
