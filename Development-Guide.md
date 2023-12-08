@@ -101,9 +101,9 @@ This will start the Docker daemon if it's not running yet, create default config
 
 Once there's a lot of green text saying `done`, go ahead and check out 
 
-`localhost:5080`
+http://127.0.0.1:5080/
 
-(http://192.168.99.100:5080/ on Windows)
+(or http://192.168.99.100:5080/ on older versions of Windows)
 
 You should see a familiar looking website.
 
